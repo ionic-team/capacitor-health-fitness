@@ -10,7 +10,7 @@ let package = Package(
             targets: ["HealthFitnessPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0-rc.0"),
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0"),
         .package(url: "https://github.com/ionic-team/ion-ios-healthfitness.git", from: "2.0.0")
     ],
     targets: [
