@@ -1,3 +1,55 @@
+# [2.0.0](https://github.com/ionic-team/capacitor-health-fitness/compare/v1.0.4...v2.0.0) (2026-11-30)
+
+
+* feat!: add Capacitor 9 support ([#21](https://github.com/ionic-team/capacitor-health-fitness/issues/21)) ([bd5071b](https://github.com/ionic-team/capacitor-health-fitness/commit/bd5071b55aea81e8f3c7e69a1c8d20ce774b700c)), closes [#6](https://github.com/ionic-team/capacitor-health-fitness/issues/6) [#12](https://github.com/ionic-team/capacitor-health-fitness/issues/12) [#14](https://github.com/ionic-team/capacitor-health-fitness/issues/14) [#13](https://github.com/ionic-team/capacitor-health-fitness/issues/13) [#17](https://github.com/ionic-team/capacitor-health-fitness/issues/17) [#16](https://github.com/ionic-team/capacitor-health-fitness/issues/16)
+
+
+### BREAKING CHANGES
+
+* Plugin now requires Capacitor 9.
+* Align plugin baselines with Capacitor 9
+
+* chore(release): 2.0.0-next.1 [skip ci]
+
+# [2.0.0-next.1](https://github.com/ionic-team/capacitor-health-fitness/compare/v1.1.0-next.2...v2.0.0-next.1) (2026-11-20)
+
+### Bug Fixes
+
+* remove outdated comment ([#16](https://github.com/ionic-team/capacitor-health-fitness/issues/16)) ([f47d2ed](https://github.com/ionic-team/capacitor-health-fitness/commit/f47d2edb1310f1814e2f3d0b24b95d02b63fd37d))
+
+### BREAKING CHANGES
+
+* Align plugin baselines with Capacitor 9
+
+* chore(example-app): turn on shrinkResources
+
+* chore(release): 2.0.0-next.2 [skip ci]
+
+# [2.0.0-next.2](https://github.com/ionic-team/capacitor-health-fitness/compare/v2.0.0-next.1...v2.0.0-next.2) (2026-11-27)
+
+### Bug Fixes
+
+* **android:** keep strings read by name when shrinking resources ([f81074f](https://github.com/ionic-team/capacitor-health-fitness/commit/f81074f298e7e15a072f97ee32499fa576806715))
+* **android:** support R8 in release builds ([acfa943](https://github.com/ionic-team/capacitor-health-fitness/commit/acfa943992214f063102ec2f6be039b0f3cbba64))
+
+* chore(release): 2.0.0-next.3 [skip ci]
+
+# [2.0.0-next.3](https://github.com/ionic-team/capacitor-health-fitness/compare/v2.0.0-next.2...v2.0.0-next.3) (2026-11-27)
+
+### Bug Fixes
+
+* **android:** bump ionhealthfitness-android to 1.0.2 ([#18](https://github.com/ionic-team/capacitor-health-fitness/issues/18)) ([be98ff1](https://github.com/ionic-team/capacitor-health-fitness/commit/be98ff12781d79aebba797ae634eb9b839704948))
+
+* chore(release): 2.0.0-next.4 [skip ci]
+
+# [2.0.0-next.4](https://github.com/ionic-team/capacitor-health-fitness/compare/v2.0.0-next.3...v2.0.0-next.4) (2026-11-27)
+
+### Bug Fixes
+
+* **android:** update proguard rules via native lib ([#20](https://github.com/ionic-team/capacitor-health-fitness/issues/20)) ([3343938](https://github.com/ionic-team/capacitor-health-fitness/commit/33439382affe34df3a556e2447c926f21498c5e4))
+
+* chore: migrate to 9.0
+
 # [2.0.0-next.4](https://github.com/ionic-team/capacitor-health-fitness/compare/v2.0.0-next.3...v2.0.0-next.4) (2026-11-27)
 
 
