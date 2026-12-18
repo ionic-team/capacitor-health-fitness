@@ -16,7 +16,7 @@ export interface RequestHealthPermissionsOptions {
   /**
    * JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" | "WRITE" | "READWRITE"}`.
    * Covers the "fitness" variable group: `STEPS`, `CALORIES_BURNED`,
-   * `DISTANCE`, `WALKING_SPEED`.
+   * `ACTIVE_CALORIES_BURNED`, `DISTANCE`, `WALKING_SPEED`.
    */
   fitnessVariables: string;
   /**
