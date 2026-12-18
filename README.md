@@ -88,6 +88,7 @@ In your app, create an `android/healthfitness.config.json` file (next to `androi
     "WEIGHT": "Write",
     "HEIGHT": "Read",
     "CALORIES_BURNED": "Read",
+    "ACTIVE_CALORIES_BURNED": "Read",
     "SLEEP": "Read",
     "BLOOD_PRESSURE": "Read",
     "BLOOD_GLUCOSE": "Read",
@@ -197,7 +198,11 @@ Call this before any other method. `allVariables`/`fitnessVariables`/
 JSON-encoded `{ IsActive, AccessType }` descriptor (`AccessType` is `READ`,
 `WRITE`, or `READWRITE`) targeting a themed subset of variables:
 
-- **Fitness:** `STEPS`, `CALORIES_BURNED`, `DISTANCE`, `WALKING_SPEED`
+- **Fitness:** `STEPS`, `CALORIES_BURNED`, `ACTIVE_CALORIES_BURNED`, `DISTANCE`, `WALKING_SPEED`
+  - `CALORIES_BURNED` is total energy (active + basal) on Android and active
+    energy only on iOS, since HealthKit has no total-calories type.
+  - `ACTIVE_CALORIES_BURNED` is active energy only on both platforms (on iOS it
+    is an alias of `CALORIES_BURNED`).
 - **Health:** `HEART_RATE`, `SLEEP`, `BLOOD_PRESSURE`, `BLOOD_GLUCOSE`,
   `OXYGEN_SATURATION`, `BODY_TEMPERATURE`
 - **Profile:** `WEIGHT`, `HEIGHT`, `BODY_FAT_PERCENTAGE`,
@@ -580,7 +585,7 @@ Android only - HealthKit has no equivalent standalone app to open.
 | ----------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **`customPermissions`** | <code>string</code> | JSON-encoded string: an array of individual variable permission descriptors, e.g. `[{"Variable":"STEPS","AccessType":"READ"}]`. Use this to request permission for specific variables not covered by (or instead of) the broader groups below. `AccessType` is `READ`, `WRITE`, or `READWRITE`.                                      |
 | **`allVariables`**      | <code>string</code> | JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" \| "WRITE" \| "READWRITE"}`. When `IsActive` is `true`, requests the given access to every health/fitness variable the plugin supports.                                                                                                                             |
-| **`fitnessVariables`**  | <code>string</code> | JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" \| "WRITE" \| "READWRITE"}`. Covers the "fitness" variable group: `STEPS`, `CALORIES_BURNED`, `DISTANCE`, `WALKING_SPEED`.                                                                                                                                          |
+| **`fitnessVariables`**  | <code>string</code> | JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" \| "WRITE" \| "READWRITE"}`. Covers the "fitness" variable group: `STEPS`, `CALORIES_BURNED`, `ACTIVE_CALORIES_BURNED`, `DISTANCE`, `WALKING_SPEED`.                                                                                                                                          |
 | **`healthVariables`**   | <code>string</code> | JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" \| "WRITE" \| "READWRITE"}`. Covers the "health" variable group: `HEART_RATE`, `SLEEP`, `BLOOD_PRESSURE`, `BLOOD_GLUCOSE`, `OXYGEN_SATURATION`, `BODY_TEMPERATURE` (iOS also includes dietary water and dietary energy consumed, which have no Android equivalent). |
 | **`profileVariables`**  | <code>string</code> | JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" \| "WRITE" \| "READWRITE"}`. Covers the "profile" variable group: `WEIGHT`, `HEIGHT`, `BODY_FAT_PERCENTAGE`, `BASAL_METABOLIC_RATE`.                                                                                                                                |
 | **`workoutVariables`**  | <code>string</code> | JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" \| "WRITE" \| "READWRITE"}`. Requests permission for HealthKit's workout type, needed for `getWorkoutData()`. iOS only - not supported on Android (`getWorkoutData()` is iOS only; this field is never read there).                                                 |
