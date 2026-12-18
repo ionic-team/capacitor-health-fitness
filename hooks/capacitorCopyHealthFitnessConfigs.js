@@ -54,6 +54,13 @@ const permissions = {
         configValue: undefined,
         wasSet: false
     },
+    ActiveCaloriesBurned: {
+        configKey: "ACTIVE_CALORIES_BURNED",
+        readPermission: "android.permission.health.READ_ACTIVE_CALORIES_BURNED",
+        writePermission: "android.permission.health.WRITE_ACTIVE_CALORIES_BURNED",
+        configValue: undefined,
+        wasSet: false
+    },
     Sleep: {
         configKey: "SLEEP",
         readPermission: "android.permission.health.READ_SLEEP",
@@ -131,7 +138,7 @@ const groupPermissions = {
         configKey: "FITNESS_VARIABLES",
         configValue: undefined,
         wasSet: false,
-        groupVariables: ["Steps", "CaloriesBurned", "WalkingSpeed", "Distance"]
+        groupVariables: ["Steps", "CaloriesBurned", "ActiveCaloriesBurned", "WalkingSpeed", "Distance"]
     },
     HealthVariables: {
         configKey: "HEALTH_VARIABLES",
