@@ -1,3 +1,10 @@
+## [1.0.5](https://github.com/ionic-team/capacitor-health-fitness/compare/v1.0.4...v1.0.5) (2026-12-21)
+
+
+### Bug Fixes
+
+* **docs:** using latest-8 tag ([fce0b89](https://github.com/ionic-team/capacitor-health-fitness/commit/fce0b897ee0e2652db9d50cf9ffbdf1607a4a7bd))
+
 ## [1.0.4](https://github.com/ionic-team/capacitor-health-fitness/compare/v1.0.3...v1.0.4) (2026-11-27)
 
 
