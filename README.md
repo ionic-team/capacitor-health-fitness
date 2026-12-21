@@ -203,6 +203,10 @@ JSON-encoded `{ IsActive, AccessType }` descriptor (`AccessType` is `READ`,
     energy only on iOS, since HealthKit has no total-calories type.
   - `ACTIVE_CALORIES_BURNED` is active energy only on both platforms (on iOS it
     is an alias of `CALORIES_BURNED`).
+    On iOS, `ACTIVE_CALORIES_BURNED` requires the Swift Package Manager
+    integration (`IONHealthFitnessLib` 2.1.0 or later). CocoaPods is no longer
+    updated and stays on 2.0.0, where the variable is not available and returns
+    error 100 ("Variable not available.").
 - **Health:** `HEART_RATE`, `SLEEP`, `BLOOD_PRESSURE`, `BLOOD_GLUCOSE`,
   `OXYGEN_SATURATION`, `BODY_TEMPERATURE`
 - **Profile:** `WEIGHT`, `HEIGHT`, `BODY_FAT_PERCENTAGE`,

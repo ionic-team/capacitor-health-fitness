@@ -17,6 +17,7 @@ export interface RequestHealthPermissionsOptions {
    * JSON-encoded string: `{"IsActive": boolean, "AccessType": "READ" | "WRITE" | "READWRITE"}`.
    * Covers the "fitness" variable group: `STEPS`, `CALORIES_BURNED`,
    * `ACTIVE_CALORIES_BURNED`, `DISTANCE`, `WALKING_SPEED`.
+   * On iOS, `ACTIVE_CALORIES_BURNED` requires Swift Package Manager (CocoaPods is no longer updated).
    */
   fitnessVariables: string;
   /**
