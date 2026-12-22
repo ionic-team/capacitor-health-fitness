@@ -1,3 +1,10 @@
+# [2.1.0](https://github.com/ionic-team/capacitor-health-fitness/compare/v2.0.0...v2.1.0) (2026-12-22)
+
+
+### Features
+
+* add ACTIVE_CALORIES_BURNED variable ([#26](https://github.com/ionic-team/capacitor-health-fitness/issues/26)) ([af75d8a](https://github.com/ionic-team/capacitor-health-fitness/commit/af75d8a2e92de1908aa07918a29ad136547d0960))
+
 # [2.0.0](https://github.com/ionic-team/capacitor-health-fitness/compare/v1.0.4...v2.0.0) (2026-11-30)
 
 
